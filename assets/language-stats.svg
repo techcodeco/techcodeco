@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="464" viewBox="0 0 1000 464" role="img" aria-labelledby="title desc">
   <title id="title">GitHub language statistics for techcodeco</title>
-  <desc id="desc">Programming language distribution across 9 public non-fork repositories.</desc>
+  <desc id="desc">Programming language distribution across 8 public non-fork repositories.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0B1020" />
@@ -28,36 +28,36 @@
   <rect x="28" y="27" width="4" height="58" rx="2" fill="url(#accent)" />
   <text x="48" y="39" class="eyebrow">TECHCODE  /  GITHUB INSIGHTS</text>
   <text x="48" y="73" class="heading">Language Distribution</text>
-  <text x="955" y="43" text-anchor="end" class="metric">9 PUBLIC REPOSITORIES</text>
+  <text x="955" y="43" text-anchor="end" class="metric">8 PUBLIC REPOSITORIES</text>
   <text x="955" y="66" text-anchor="end" class="muted">6 languages detected</text>
   <rect x="42" y="132" width="916" height="14" rx="7" fill="#202A42" />
   <clipPath id="barClip"><rect x="42" y="132" width="916" height="14" rx="7" /></clipPath>
-  <g clip-path="url(#barClip)"><rect x="42.00" y="132" width="560.42" height="14" fill="#3178C6" /><rect x="602.42" y="132" width="297.97" height="14" fill="#F1E05A" /><rect x="900.39" y="132" width="55.62" height="14" fill="#563D7C" /><rect x="956.01" y="132" width="1.05" height="14" fill="#E34C26" /><rect x="957.05" y="132" width="0.75" height="14" fill="#89E051" /></g>
+  <g clip-path="url(#barClip)"><rect x="42.00" y="132" width="538.06" height="14" fill="#F1E05A" /><rect x="580.06" y="132" width="275.78" height="14" fill="#3178C6" /><rect x="855.83" y="132" width="98.64" height="14" fill="#563D7C" /><rect x="954.47" y="132" width="1.85" height="14" fill="#E34C26" /><rect x="956.32" y="132" width="1.32" height="14" fill="#89E051" /></g>
   
       <g>
-        <circle cx="52" cy="193" r="5.5" fill="#3178C6" />
-        <text x="70" y="198" class="language">TypeScript</text>
+        <circle cx="52" cy="193" r="5.5" fill="#F1E05A" />
+        <text x="70" y="198" class="language">JavaScript</text>
         <rect x="270" y="187" width="420" height="10" rx="5" fill="#202A42" />
-        <rect x="270" y="187" width="256.96" height="10" rx="5" fill="#3178C6" />
-        <text x="720" y="198" class="percent">61.2%</text>
-        <text x="950" y="198" text-anchor="end" class="bytes">1.4 MB</text>
+        <rect x="270" y="187" width="246.71" height="10" rx="5" fill="#F1E05A" />
+        <text x="720" y="198" class="percent">58.7%</text>
+        <text x="950" y="198" text-anchor="end" class="bytes">775.6 KB</text>
       </g>
 
       <g>
-        <circle cx="52" cy="232" r="5.5" fill="#F1E05A" />
-        <text x="70" y="237" class="language">JavaScript</text>
+        <circle cx="52" cy="232" r="5.5" fill="#3178C6" />
+        <text x="70" y="237" class="language">TypeScript</text>
         <rect x="270" y="226" width="420" height="10" rx="5" fill="#202A42" />
-        <rect x="270" y="226" width="136.62" height="10" rx="5" fill="#F1E05A" />
-        <text x="720" y="237" class="percent">32.5%</text>
-        <text x="950" y="237" text-anchor="end" class="bytes">761.7 KB</text>
+        <rect x="270" y="226" width="126.45" height="10" rx="5" fill="#3178C6" />
+        <text x="720" y="237" class="percent">30.1%</text>
+        <text x="950" y="237" text-anchor="end" class="bytes">397.5 KB</text>
       </g>
 
       <g>
         <circle cx="52" cy="271" r="5.5" fill="#563D7C" />
         <text x="70" y="276" class="language">CSS</text>
         <rect x="270" y="265" width="420" height="10" rx="5" fill="#202A42" />
-        <rect x="270" y="265" width="25.50" height="10" rx="5" fill="#563D7C" />
-        <text x="720" y="276" class="percent">6.1%</text>
+        <rect x="270" y="265" width="45.23" height="10" rx="5" fill="#563D7C" />
+        <text x="720" y="276" class="percent">10.8%</text>
         <text x="950" y="276" text-anchor="end" class="bytes">142.2 KB</text>
       </g>
 
@@ -66,7 +66,7 @@
         <text x="70" y="315" class="language">HTML</text>
         <rect x="270" y="304" width="420" height="10" rx="5" fill="#202A42" />
         <rect x="270" y="304" width="2.00" height="10" rx="5" fill="#E34C26" />
-        <text x="720" y="315" class="percent">0.1%</text>
+        <text x="720" y="315" class="percent">0.2%</text>
         <text x="950" y="315" text-anchor="end" class="bytes">2.7 KB</text>
       </g>
 
@@ -88,6 +88,6 @@
         <text x="950" y="393" text-anchor="end" class="bytes">523 B</text>
       </g>
   <line x1="42" y1="430" x2="958" y2="430" stroke="#343D59" />
-  <text x="42" y="449" class="muted">Updated 4 Dec 2026 · Generated automatically with GitHub Actions</text>
+  <text x="42" y="449" class="muted">Updated 5 Dec 2026 · Generated automatically with GitHub Actions</text>
   <text x="958" y="449" text-anchor="end" class="muted">CODE • BUILD • LEVEL UP</text>
 </svg>
