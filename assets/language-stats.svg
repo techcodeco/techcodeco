@@ -32,32 +32,32 @@
   <text x="955" y="66" text-anchor="end" class="muted">6 languages detected</text>
   <rect x="42" y="132" width="916" height="14" rx="7" fill="#202A42" />
   <clipPath id="barClip"><rect x="42" y="132" width="916" height="14" rx="7" /></clipPath>
-  <g clip-path="url(#barClip)"><rect x="42.00" y="132" width="498.47" height="14" fill="#F1E05A" /><rect x="540.47" y="132" width="331.06" height="14" fill="#3178C6" /><rect x="871.52" y="132" width="83.49" height="14" fill="#563D7C" /><rect x="955.01" y="132" width="1.57" height="14" fill="#E34C26" /><rect x="956.58" y="132" width="1.12" height="14" fill="#89E051" /></g>
+  <g clip-path="url(#barClip)"><rect x="42.00" y="132" width="467.08" height="14" fill="#F1E05A" /><rect x="509.08" y="132" width="372.48" height="14" fill="#3178C6" /><rect x="881.56" y="132" width="73.79" height="14" fill="#563D7C" /><rect x="955.36" y="132" width="1.39" height="14" fill="#E34C26" /><rect x="956.75" y="132" width="0.99" height="14" fill="#89E051" /></g>
   
       <g>
         <circle cx="52" cy="193" r="5.5" fill="#F1E05A" />
         <text x="70" y="198" class="language">JavaScript</text>
         <rect x="270" y="187" width="420" height="10" rx="5" fill="#202A42" />
-        <rect x="270" y="187" width="228.56" height="10" rx="5" fill="#F1E05A" />
-        <text x="720" y="198" class="percent">54.4%</text>
-        <text x="950" y="198" text-anchor="end" class="bytes">848.9 KB</text>
+        <rect x="270" y="187" width="214.16" height="10" rx="5" fill="#F1E05A" />
+        <text x="720" y="198" class="percent">51.0%</text>
+        <text x="950" y="198" text-anchor="end" class="bytes">900.0 KB</text>
       </g>
 
       <g>
         <circle cx="52" cy="232" r="5.5" fill="#3178C6" />
         <text x="70" y="237" class="language">TypeScript</text>
         <rect x="270" y="226" width="420" height="10" rx="5" fill="#202A42" />
-        <rect x="270" y="226" width="151.79" height="10" rx="5" fill="#3178C6" />
-        <text x="720" y="237" class="percent">36.1%</text>
-        <text x="950" y="237" text-anchor="end" class="bytes">563.8 KB</text>
+        <rect x="270" y="226" width="170.79" height="10" rx="5" fill="#3178C6" />
+        <text x="720" y="237" class="percent">40.7%</text>
+        <text x="950" y="237" text-anchor="end" class="bytes">717.7 KB</text>
       </g>
 
       <g>
         <circle cx="52" cy="271" r="5.5" fill="#563D7C" />
         <text x="70" y="276" class="language">CSS</text>
         <rect x="270" y="265" width="420" height="10" rx="5" fill="#202A42" />
-        <rect x="270" y="265" width="38.28" height="10" rx="5" fill="#563D7C" />
-        <text x="720" y="276" class="percent">9.1%</text>
+        <rect x="270" y="265" width="33.84" height="10" rx="5" fill="#563D7C" />
+        <text x="720" y="276" class="percent">8.1%</text>
         <text x="950" y="276" text-anchor="end" class="bytes">142.2 KB</text>
       </g>
 
@@ -88,6 +88,6 @@
         <text x="950" y="393" text-anchor="end" class="bytes">523 B</text>
       </g>
   <line x1="42" y1="430" x2="958" y2="430" stroke="#343D59" />
-  <text x="42" y="449" class="muted">Updated 7 Dec 2026 · Generated automatically with GitHub Actions</text>
+  <text x="42" y="449" class="muted">Updated 8 Dec 2026 · Generated automatically with GitHub Actions</text>
   <text x="958" y="449" text-anchor="end" class="muted">CODE • BUILD • LEVEL UP</text>
 </svg>
